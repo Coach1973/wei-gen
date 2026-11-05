@@ -1,0 +1,155 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "學經歷・重要時刻",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Warm documentary photograph of a Taiwanese man in his fifties with short black hair and a black shirt, speaking at a podium to a room of plant-based food business owners, a long table with fresh vegetables, tofu and fruit in the foreground, soft morning sunlight through tall windows, warm yellow and leafy green palette, candid and friendly, no text, no lettering, no logos",
+    "note_zh": "兩岸素食商家座談會主題演講現場（建議換成真實照片）"
+  },
+  {
+    "id": "IMG-002",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Bright forum stage photograph, a panel discussion about digital agriculture, large screen behind showing an abstract map of farm-to-city routes drawn as glowing green lines, audience silhouettes in the foreground, warm sunny lighting with orange and green accents, optimistic mood, no text, no lettering, no logos",
+    "note_zh": "2026《數位生態與農產通路革命》論壇"
+  },
+  {
+    "id": "IMG-003",
+    "section": "學經歷・重要時刻",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Overhead flat-lay of a laptop showing an abstract online shop interface made of colourful shapes, surrounded by boxes of fresh organic vegetables, kraft paper bags and a smartphone, sunny wooden table, warm yellow and green palette, no text, no lettering, no logos",
+    "note_zh": "電商開店平台合作：把好農產搬上網"
+  },
+  {
+    "id": "IMG-004",
+    "section": "專長・維根飲食倡導（大卡）",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt_en": "Wide sunlit photograph of a long communal dining table filled with colourful vegan dishes — grain bowls, roasted vegetables, tofu, fresh salads, fruit — many hands from different people sharing food, golden afternoon light, warm yellow, orange and leafy green tones, sense of peace and abundance, no text, no lettering, no logos",
+    "note_zh": "維根（Vegan）飲食：一張讓人和平相處的餐桌"
+  },
+  {
+    "id": "IMG-005",
+    "section": "專長・科技冷鏈",
+    "type": "圖解背景",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Clean bright photograph of a refrigerated delivery truck at dawn being loaded with crates of fresh green vegetables, cool blue mist from the cold chain contrasted with warm sunrise light, orderly and modern, no text, no lettering, no logos",
+    "note_zh": "科技冷鏈：讓新鮮一路保鮮到餐桌"
+  },
+  {
+    "id": "IMG-006",
+    "section": "專長・產銷調節",
+    "type": "圖解背景",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Farmer's market stall in warm sunlight with neatly balanced piles of seasonal vegetables, a tablet on the counter showing an abstract rising-and-falling line chart in green, friendly and orderly, yellow and green palette, no text, no lettering, no logos",
+    "note_zh": "產銷調節：用數據讓價格不再暴起暴落"
+  },
+  {
+    "id": "IMG-007",
+    "section": "專長・青農與氣候調適",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Young Taiwanese farmer in a straw hat checking crops in a terraced vegetable field after rain, holding a smartphone, dramatic clouds clearing to bright sun, lush green and golden tones, hopeful mood, no text, no lettering, no logos",
+    "note_zh": "陪青年農民面對氣候變遷"
+  },
+  {
+    "id": "IMG-008",
+    "section": "專長・電商與數位轉型",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Small family-run vegetarian shop counter with a smiling owner packing an online order, a phone on a stand showing an abstract order notification shape, warm sunny interior, yellow and green palette, no text, no lettering, no logos",
+    "note_zh": "小店也能數位轉型"
+  },
+  {
+    "id": "IMG-009",
+    "section": "生活事蹟・選擇維根",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Gentle illustrated-style photograph of a single bowl of colourful vegetables and grains on a sunny windowsill, a hand placing a sprig of basil, quiet morning, soft warm yellow light and leafy green, symbol of a personal decision, no text, no lettering, no logos",
+    "note_zh": "從一碗蔬食開始的選擇"
+  },
+  {
+    "id": "IMG-010",
+    "section": "生活事蹟・走上兩岸講台",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "reference": "IMG-001 若有真實照片可參考",
+    "prompt_en": "A speaker on a bright stage seen from behind the audience, warm spotlight, rows of attentive listeners, plants decorating the stage edge, golden and green palette, no text, no lettering, no logos",
+    "note_zh": "走上兩岸講台分享維根理念"
+  },
+  {
+    "id": "IMG-011",
+    "section": "生活事蹟・跨入數位生態",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Conceptual photograph of a farm field at golden hour overlaid with subtle glowing network lines connecting farms, a cold-storage warehouse and a city skyline in the distance, optimistic, warm orange and green, no text, no lettering, no logos",
+    "note_zh": "把農田、冷鏈與城市串成一張網"
+  },
+  {
+    "id": "IMG-012",
+    "section": "公益足跡・主圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt_en": "Volunteers of different ages sharing free vegan meals with community members under a sunny outdoor tent, smiling faces, baskets of vegetables, warm golden light, yellow and leafy green palette, sense of kindness, no text, no lettering, no logos",
+    "note_zh": "以蔬食分享善意（請換成本人公益活動照）"
+  },
+  {
+    "id": "IMG-013",
+    "section": "公益足跡・陪伴青農",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Group of young farmers and a mentor kneeling together in a vegetable field examining soil and seedlings, morning sun, mud on boots, hopeful and warm, green and gold tones, no text, no lettering, no logos",
+    "note_zh": "陪伴青農的公益時間"
+  },
+  {
+    "id": "IMG-014",
+    "section": "媒體牆・精選：兩岸素食商家座談會",
+    "type": "實景修飾",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt_en": "Wide conference room photograph, a speaker presenting to vegetarian restaurant and food company owners seated at round tables with plant-based dishes, warm natural light, yellow and green palette, no text, no lettering, no logos",
+    "note_zh": "媒體牆縮圖：兩岸素食商家座談會主題演講"
+  },
+  {
+    "id": "IMG-015",
+    "section": "媒體牆・數位生態與農產通路革命",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference": "無",
+    "prompt_en": "Video-thumbnail style photograph of a speaker gesturing beside a large screen showing abstract glowing farm-to-table supply-chain lines, bright studio, orange and green accents, no text, no lettering, no logos",
+    "note_zh": "媒體牆縮圖：2026《數位生態與農產通路革命》影片"
+  },
+  {
+    "id": "IMG-016",
+    "section": "生活事蹟・2026 農產通路革命",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "A speaker on a sunlit forum stage beside a big screen of abstract glowing lines linking farms, cold-chain warehouses and city markets, audience of young farmers in the foreground, warm orange and green palette, hopeful, no text, no lettering, no logos",
+    "note_zh": "2026 在論壇談農產通路革命"
+  },
+  {
+    "id": "IMG-017",
+    "section": "公益足跡・兩岸素食商家座談會",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "reference": "無",
+    "prompt_en": "Friendly roundtable meeting of vegetarian restaurant owners sharing plant-based dishes and talking, warm natural light, yellow and leafy green palette, candid, no text, no lettering, no logos",
+    "note_zh": "公益足跡：在座談會分享維根理念"
+  }
+]
